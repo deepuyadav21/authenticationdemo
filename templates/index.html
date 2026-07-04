@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Auth Gateway</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container" style="text-align: center;">
+        <i class="fa-solid fa-shield-halved" style="font-size: 60px; color: #6366f1; margin-bottom: 20px;"></i>
+        <h2>Identity Management</h2>
+        <p class="subtitle">Secure Registration & Authentication Hub</p>
+        
+        <div style="margin-top: 30px; display: flex; flex-direction: column; gap: 15px;">
+            <a href="{{ url_for('login') }}"><button class="btn">Log In</button></a>
+            <a href="{{ url_for('register') }}"><button class="btn" style="background: #222227; border: 1px solid #2e2e38;">Create Account</button></a>
+        </div>
+    </div>
+</body>
+</html>
